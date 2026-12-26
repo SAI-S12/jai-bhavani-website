@@ -7,7 +7,7 @@ export default function Hero() {
       <div className="wrap">
         <div>
           <p className="tag">{company.tagline}</p>
-          <h1>Housekeeping and facility management for campuses, offices and hospitals</h1>
+          <h1>Housekeeping and facility management for campuses, offices and hospitals in Hyderabad</h1>
           <p className="lead">
             Trained staff, professional machinery and Diversey chemicals, managed by an on-site supervisor. One
             monthly contract covers the people, the materials and the equipment.

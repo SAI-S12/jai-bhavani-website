@@ -165,11 +165,3 @@ export const standards = [
   { title: "Prompt reporting", text: "Cleaning and maintenance issues are reported to your administration as soon as they are found." },
   { title: "Flexible terms", text: "Extra manpower or services are added by mutual agreement; payment terms are agreed with you." },
 ];
-
-export const premisesTypes = [
-  "School or college",
-  "Hospital",
-  "Corporate office",
-  "Industrial or commercial",
-  "Residential or hostel",
-];

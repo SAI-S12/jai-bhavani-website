@@ -160,21 +160,18 @@ nav{display:flex;align-items:center;gap:24px;max-width:1240px;margin:0 auto;padd
 .cards a,.cards li span:not(.ic){display:block;color:#fff;text-decoration:none;font-weight:700;overflow-wrap:break-word}
 .cards a:hover{color:var(--yel)}
 .cards li span:not(.ic){font-weight:600;color:#dbe5ff}
-form{background:#fff;color:#0f1d3d;border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
-:root[data-theme=dark] form{background:#10224d;color:#e7edfb}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) form{background:#10224d;color:#e7edfb}}
-form h3{font-size:24px;margin:0}
-.fsub{margin:-6px 0 4px;font-size:14px;opacity:.7}
-label{display:grid;gap:6px;font-weight:700;font-size:14px}
-input,select,textarea{font:16px "Nunito Sans",sans-serif;min-height:46px;padding:10px 14px;border:1.5px solid #c3cfe9;border-radius:10px;background:transparent;color:inherit;width:100%;transition:border-color .15s,box-shadow .15s}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px #1749c433}
-form .btn{width:100%;margin-top:4px}
-textarea{min-height:88px;resize:vertical}
-select option{color:#0f1d3d}
-.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media(max-width:480px){.row{grid-template-columns:minmax(0,1fr)}}
-.status{margin:0;border-radius:12px;padding:14px 16px;font-weight:700}
-.status.ok{background:#e8f7ed;color:#145c2a}.status.err{background:#fdecec;color:#8a1c1c}
+.mapcard{background:#ffffff0f;border:1px solid #ffffff26;border-top:4px solid var(--yel);border-radius:20px;display:grid;box-shadow:0 30px 60px -30px #000a}
+.mapframe{position:relative}
+.mapframe iframe{display:block;width:100%;border-radius:16px 16px 0 0;height:clamp(260px,34vw,360px);border:0;background:#1a2f6b}
+.maptag{position:absolute;right:12px;top:12px;display:inline-flex;align-items:center;gap:6px;background:var(--yel);color:var(--navy);font:800 13px Montserrat,sans-serif;padding:6px 12px;border-radius:999px;box-shadow:0 6px 16px -6px #0008}
+.mapbody{display:flex;gap:14px;align-items:flex-start;padding:22px 24px 6px}
+.mapbody .ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--yel);display:grid;place-items:center}
+.mapbody h3{font-size:20px;margin:2px 0 4px;color:#fff}
+.mapbody p{margin:0;color:#c9d6f5;font-size:15px}
+.mapbtns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:18px 24px 24px}
+@media(max-width:480px){.mapbtns{grid-template-columns:minmax(0,1fr)}}
+.mapbtns .btn{padding:0 16px}
+.mapbtns .btn.o{color:#fff;border-color:#ffffff66}.mapbtns .btn.o:hover{border-color:var(--yel);color:var(--yel)}
 footer{background:#061a4d;color:#b8c7ea;font-size:15px;border-top:4px solid var(--yel)}
 .fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:36px;padding:clamp(40px,6vw,72px) max(5vw,16px)}
 @media(max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -244,5 +241,3 @@ footer b{color:#fff}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*,*::before,*::after{animation:none !important;transition:none !important}}
 
 /* whatsapp button */
-.btn.wa{background:#25d366;color:#fff}.btn.wa:hover{background:#1ebe5b}
-.status a{color:inherit;font-weight:800}
