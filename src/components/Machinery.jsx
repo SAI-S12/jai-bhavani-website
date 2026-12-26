@@ -15,10 +15,12 @@ export default function Machinery() {
           {machines.map((m) => (
             <article className="m" key={m.name}>
               <figure>
-                <span className="qty">×{m.qty}</span>
                 <img src={`/img/${m.img}`} alt={m.name} loading="lazy" />
               </figure>
               <div>
+                <span className="qty" aria-label={`${m.qty} supplied`}>
+                  <b>{m.qty}</b> units
+                </span>
                 <h3>{m.name}</h3>
                 <p>{m.use}</p>
               </div>
