@@ -2,6 +2,19 @@ import { useEffect, useState } from "react";
 import { company, navLinks } from "../data";
 import { Logo, MailIcon, PhoneIcon, PinIcon } from "./icons";
 
+// Glide to the section instead of jumping, and keep the #link in the address bar.
+function scrollToSection(e) {
+  const href = e.currentTarget.getAttribute("href");
+  const target = document.querySelector(href);
+  if (!target) return;
+  e.preventDefault();
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const behavior = reduce ? "auto" : "smooth";
+  if (href === "#top") window.scrollTo({ top: 0, behavior });
+  else target.scrollIntoView({ behavior, block: "start" });
+  history.pushState(null, "", href);
+}
+
 export default function Header() {
   const [active, setActive] = useState("");
   const [open, setOpen] = useState(false);
@@ -57,7 +70,7 @@ export default function Header() {
 
       <header className={scrolled ? "scrolled" : ""}>
         <nav aria-label="Main">
-          <a className="logo" href="#top" aria-label="Jai Bhavani Housekeeping Works, home">
+          <a className="logo" href="#top" aria-label="Jai Bhavani Housekeeping Works, home" onClick={scrollToSection}>
             <Logo color="currentColor" />
             <span>
               <b>JAI BHAVANI</b>
@@ -71,13 +84,16 @@ export default function Header() {
                 href={l.href}
                 className={active === l.href ? "on" : ""}
                 aria-current={active === l.href ? "true" : undefined}
-                onClick={() => setOpen(false)}
+                onClick={(e) => {
+                  setOpen(false);
+                  scrollToSection(e);
+                }}
               >
                 {l.label}
               </a>
             ))}
           </div>
-          <a className="btn b" href="#contact">
+          <a className="btn b" href="#contact" onClick={scrollToSection}>
             Get a quote
           </a>
           <button
