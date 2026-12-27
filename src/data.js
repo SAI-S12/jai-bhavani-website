@@ -9,8 +9,8 @@ export const company = {
   email: "jaibhavanihousekeepingworks@gmail.com",
   whatsapp: "919948055551", // number that receives quote requests (country code, no +)
   phones: [
-    { label: "99480 55551", tel: "+919948055551" },
     { label: "97043 18042", tel: "+919704318042" },
+    { label: "99480 55551", tel: "+919948055551" },
   ],
 };
 
